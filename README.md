@@ -26,7 +26,7 @@ This project uses the **Flickr30k** dataset. The dataset features over 30,000 im
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Usman-N123/Neural-Storyteller-Image-Captioning]
+   git clone https://github.com/Usman-N123/Neural-Storyteller-Image-Captioning.git
 
 2. **Install Dependencies:**
     ```bash
